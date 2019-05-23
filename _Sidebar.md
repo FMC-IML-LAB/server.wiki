@@ -2,7 +2,7 @@
 * [需求列表](https://github.com/FMC-IML-LAB/server/wiki/requirements)
 
 ## 软件安装经验
-* []
+* [安装问题](https://github.com/FMC-IML-LAB/server/wiki/INSTALL-QA)
 
 ## 服务器问题解决
 * [服务器网络问题](https://github.com/FMC-IML-LAB/server/wiki/NET-QA)
