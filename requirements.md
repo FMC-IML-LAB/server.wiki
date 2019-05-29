@@ -1,9 +1,9 @@
 ## Welcome to the server wiki!
-![](http://img.youai123.com/ugc/1558589312-80606.jpg)
 ## Please post your request in order and check if list duplication exists!
 
-* ...
-* ...
+* [] CUDA10.0 CUDA 9.0 
+* [] Python2.7 Python3.6
+* []
 
 
 
