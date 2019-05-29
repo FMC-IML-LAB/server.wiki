@@ -9,6 +9,7 @@
 * [x] Matlab2018b
 * [x] ffmpeg 3.4.6
 * [x] docker 18.09.6
+* [x] jupyter
 
 
 
