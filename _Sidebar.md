@@ -3,8 +3,8 @@
 * [需求列表](https://github.com/FMC-IML-LAB/server/wiki/requirements)
 
 ## 数据库
-* [图像数据集](https://github.com/FMC-IML-LAB/server/wiki/Dataset)
-* [点云数据集]
+* [图像数据集](https://github.com/FMC-IML-LAB/server/wiki/Dataset#image)
+* [点云数据集](https://github.com/FMC-IML-LAB/server/wiki/Dataset#pointcloud)
 
 ## 软件安装经验
 * [安装问题](https://github.com/FMC-IML-LAB/server/wiki/INSTALL-QA)
