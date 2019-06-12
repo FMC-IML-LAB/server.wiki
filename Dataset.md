@@ -6,6 +6,7 @@ format: [link][intro][task]
 ## ********************* Point Cloud *********************
 * [ ModelNet ](http://modelnet.cs.princeton.edu/) The Princeton ModelNet . `[cls. seg. reg.]`
 * [ ShapeNet ](https://www.shapenet.org/)  A collaborative dataset between researchers at Princeton, Stanford and TTIC. `[cls. seg. reg.]`
+* [ MVUB ](https://jpeg.org/plenodb/pc/microsoft) Microsoft Voxelized Upper Bodies dataset . `[cls. seg. reg.]`
 
 ## *********** Image Quality Assessment *************
 * [ TID2008 ](http://www.ponomarenko.info/tid2008.htm) A Database for Evaluation of Full-Reference Visual Quality Assessment Metrics. `[FR-IQA. NR-IQA.]`
