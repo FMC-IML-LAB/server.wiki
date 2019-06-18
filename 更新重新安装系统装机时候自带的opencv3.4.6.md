@@ -1,0 +1,1 @@
+前几天由于c++版本的opencv3.4.6出问题，目前我（李金龙）安装了一个新的opencv3.4.6，然后再/usr/local/lib/pkgconfig/目录下，把链接库opencv.pc链接到我自己目录下的opencv安装路径，后面有同学用到c++版本opencv有问题的可以找我再改改。建议大家以后使用自己用户下的python环境，比如anaconda，anaconda虚拟环境下pip安装opencv也很方便，pip install opencv-python(或者opencv_contrib-python)，避免污染系统的很多链接问题。
