@@ -13,3 +13,4 @@
 ## 服务器问题解决
 * [服务器网络问题](https://github.com/FMC-IML-LAB/server/wiki/NET-QA)
 * [GPU使用问题](https://github.com/FMC-IML-LAB/server/wiki/GPU-QA)
+* [安装包问题](https://github.com/FMC-IML-LAB/server/wiki/packet-QA)
